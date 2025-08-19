@@ -1,0 +1,14 @@
+{
+  "files": {
+    "main.css": "/deart/static/css/main.3c7c09d9.css",
+    "main.js": "/deart/static/js/main.de80bba2.js",
+    "static/media/logo1.png": "/deart/static/media/logo1.2c5e2b65604e120ab240.png",
+    "index.html": "/deart/index.html",
+    "main.3c7c09d9.css.map": "/deart/static/css/main.3c7c09d9.css.map",
+    "main.de80bba2.js.map": "/deart/static/js/main.de80bba2.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.3c7c09d9.css",
+    "static/js/main.de80bba2.js"
+  ]
+}

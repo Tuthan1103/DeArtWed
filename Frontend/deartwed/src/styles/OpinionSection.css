@@ -1,0 +1,110 @@
+.section-title {
+    font-weight: 700;
+    margin-right: 25px;
+    cursor: pointer;
+    transition: color 0.3s;
+  }
+  
+  .section-title.active {
+    color: #000;
+    border-bottom: 2px solid #b60e0e;
+  }
+  
+  .section-title.inactive {
+    color: #bbb;
+  }
+  
+  .title-hr {
+    border-color: #b60e0e;
+    width: 50px;
+    margin-left: 0;
+  }
+  
+  .see-all {
+    color: #000;
+    text-decoration: none;
+  }
+  
+  .see-all:hover {
+    color: #b60e0e;
+  }
+  
+  .opinion-tabs {
+    gap: 15px;
+  }
+  
+  .opinion-section .card-title {
+    font-size: 15px;
+  }
+  
+  .opinion-section .card-text {
+    font-size: 13px;
+  }
+  
+  .opinion-section img {
+    height: 180px;
+    object-fit: cover;
+    border-radius: 10px;
+  }
+  
+  .opinion-section .author-info small {
+    font-size: 12px;
+  }
+  
+  .opinion-section img {
+    width: 100%;
+    height: 180px;
+    object-fit: contain;    
+    background-color: #f9f9f9;
+  }
+  
+  .opinion-section .opinion-item .card-img-top {
+    width: 100%;
+    height: 180px;
+    object-fit: contain;
+    background-color: #f9f9f9;
+  }
+  
+  .opinion-section .position-relative {
+    position: relative;
+  }
+  
+  .opinion-section .scroll-btn {
+    position: absolute;
+    top: 45%;
+    transform: translateY(-50%);
+    background-color: rgba(0,0,0,0.4);
+    color: #fff;
+    border: none;
+    border-radius: 50%;
+    width: 35px;
+    height: 35px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    z-index: 10;
+    transition: all 0.3s ease;
+  }
+  
+  .opinion-section .scroll-btn:hover {
+    background-color: rgba(0,0,0,0.6);
+  }
+  
+  .opinion-section .scroll-btn.left {
+    left: -15px;
+  }
+  
+  .opinion-section .scroll-btn.right {
+    right: -15px;
+  }
+  
+  .opinion-section .row {
+    overflow-x: auto;
+    scroll-behavior: smooth;
+  }
+  
+  .opinion-section .row::-webkit-scrollbar {
+    display: none; /* ẩn scrollbar mặc định */
+  }
+  

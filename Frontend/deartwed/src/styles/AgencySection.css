@@ -1,0 +1,61 @@
+.section-title {
+    font-size: 20px;
+    font-weight: 700;
+  }
+  
+  .title-hr {
+    border-color: #b60e0e;
+    width: 50px;
+    margin-left: 0;
+    margin-bottom: 10px;
+  }
+  
+  .see-all {
+    text-decoration: none;
+    color: #000;
+  }
+  
+  .see-all:hover {
+    color: #b60e0e;
+  }
+  
+  /* Custom phần tác giả nổi bật */
+  .featured-authors-section .author-item img {
+    border-radius: 50%;
+  }
+  
+  .featured-authors-section .author-item p {
+    font-size: 14px;
+  }
+  
+  .featured-authors-section .author-item small {
+    font-size: 12px;
+  }
+  
+  /* giảm nhẹ margin, padding để cân đối layout */
+  .card-img-top.rounded {
+    height: 180px;
+    object-fit: cover;
+    border-radius: 10px;
+  }
+  
+  .card-body .card-title {
+    font-size: 15px;
+  }
+  
+  .card-body .card-text {
+    font-size: 13px;
+  }
+  
+  .author-info small {
+    font-size: 12px;
+  }
+  .agency-section .card-img-top {
+    width: 100%;
+    height: 180px;          
+    object-fit: contain;    
+    background-color: #f9f9f9;
+  }
+  
+  
+  

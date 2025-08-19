@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="DdlMappings">
+    <mapping uuid="04321767-6d5f-46ec-8962-a4b10069687a" name="@localhost Mapping">
+      <data-sources db="6438f2ac-2918-44b0-acc8-5dc9a21d22ee" />
+      <scope>
+        <node kind="database" negative="1" />
+      </scope>
+    </mapping>
+  </component>
+</project>

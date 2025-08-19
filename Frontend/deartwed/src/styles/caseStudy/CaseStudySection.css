@@ -1,0 +1,40 @@
+.case-study-section .position-relative {
+    position: relative;
+  }
+    
+  .case-study-section .row {
+    overflow-x: auto;
+    scroll-behavior: smooth;
+  }
+  
+
+  .case-study-section .tag-label {
+    color: #b60e0e;
+    font-weight: 700;
+    font-size: 12px;
+  }
+  
+  .case-study-section .card-title {
+    font-size: 15px;
+  }
+  
+  .case-study-section .card-text {
+    font-size: 13px;
+  }
+  
+  .case-study-section img {
+    height: 160px;
+    object-fit: contain;
+    border-radius: 10px;
+  }
+  
+  
+  .case-study-section .card-img-top {
+    width: 100%;              /* Giữ chiều rộng của ảnh */
+    height: 160px;            /* Giới hạn chiều cao ảnh như các phần trên */
+    object-fit: contain;        /* Đảm bảo ảnh phủ đầy khung mà không bị bóp méo */
+    border-radius: 10px;      /* Bo góc nhẹ cho ảnh */
+    background-color: #f9f9f9;/* Thêm màu nền khi ảnh không đủ phủ khung */
+    display: block;           /* Đảm bảo ảnh không bị giãn ra ngoài */
+  }
+  

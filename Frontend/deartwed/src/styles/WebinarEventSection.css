@@ -1,0 +1,63 @@
+.webinar-event-section .position-relative {
+    position: relative;
+  }
+  
+  .webinar-event-section .scroll-btn {
+    position: absolute;
+    top: 45%;
+    transform: translateY(-50%);
+    background-color: rgba(0,0,0,0.4);
+    color: #fff;
+    border: none;
+    border-radius: 50%;
+    width: 35px;
+    height: 35px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    z-index: 10;
+    transition: all 0.3s ease;
+  }
+  
+  .webinar-event-section .scroll-btn:hover {
+    background-color: rgba(0,0,0,0.6);
+  }
+  
+  .webinar-event-section .scroll-btn.left {
+    left: -15px;
+  }
+  
+  .webinar-event-section .scroll-btn.right {
+    right: -15px;
+  }
+  
+  .webinar-event-section .row {
+    overflow-x: auto;
+    scroll-behavior: smooth;
+  }
+  
+  .webinar-event-section .row::-webkit-scrollbar {
+    display: none; /* ẩn scrollbar mặc định */
+  }
+  
+  .webinar-event-section .card-title {
+    font-size: 15px;
+  }
+  
+  .webinar-event-section .card-text {
+    font-size: 13px;
+  }
+  
+  .webinar-event-section img {
+    height: 160px;
+    object-fit: cover;
+    border-radius: 10px;
+  }
+  
+  .webinar-event-section .tag-label {
+    color: #b60e0e;
+    font-weight: 700;
+    font-size: 12px;
+  }
+  

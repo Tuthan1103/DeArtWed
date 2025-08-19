@@ -1,0 +1,84 @@
+/* Thanh navbar tổng thể */
+.my-navbar {
+  width: 100%;
+  background-color: #f9f9f7;
+  color: #333;
+}
+
+/* Phần trên của Navbar: căn giữa nhóm nội dung và thêm đường kẻ dưới */
+.my-navbar-top {
+  padding: 10px 20px;
+  display: flex;
+  justify-content: center;
+  border-bottom: 1px solid #ccc;
+}
+
+/* Danh sách các mục trong phần trên của Navbar */
+.my-navbar-links {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+/* Logo hình tròn */
+.logo-img {
+  width: 60px;
+  height: 60px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+/* Icon */
+.icon {
+  margin-right: 6px;
+  font-size: 18px;
+  color: #333;
+  vertical-align: middle;
+  transition: color 0.3s ease;
+}
+
+/* Link style cho các mục, loại bỏ gạch chân */
+.my-navbar-links li a {
+  text-decoration: none !important;
+  color: #333 !important;
+  font-size: 16px;
+  font-weight: 500;
+  transition: color 0.3s ease;
+}
+
+/* Khi rê chuột vào từng mục, đổi màu link và icon */
+.my-navbar-links li:hover a,
+.my-navbar-links li:hover .icon {
+  color: #ff5722 !important;
+}
+
+/* Phần dưới của Navbar */
+.my-navbar-bottom {
+  background-color: #f9f9f7;
+  padding: 10px 20px;
+}
+
+/* Danh sách các mục trong phần dưới */
+.my-navbar-bottom-links {
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.my-navbar-bottom-links li a {
+  text-decoration: none;
+  color: #333;
+  font-size: 14px;
+  transition: color 0.3s ease;
+}
+
+/* Hover cho phần dưới */
+.my-navbar-bottom-links li a:hover {
+  color: #ff5722;
+}

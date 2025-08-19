@@ -1,0 +1,67 @@
+/* chỉnh ảnh lớn hiển thị toàn bộ nội dung, không bị cắt */
+.brands-section .col-md-7 .card-img-top {
+  width: 100%;
+  height: 180px;            
+  object-fit: contain;      
+  background-color: #f9f9f9;
+}
+
+
+
+/* Giảm khoảng cách giữa các phần tử text */
+.brands-section .card-title {
+  font-size: 14px;
+}
+
+.brands-section .card-text,
+.brands-section .author-info small {
+  font-size: 12px;
+}
+
+.brands-section .hot-rank {
+  font-size: 18px;
+}
+
+/* giảm chiều cao các ảnh nhỏ bên phải */
+.brands-section .col-md-5 .card img {
+  height: 40px;
+  width: 60px;
+}
+
+/* Tổng thể các item */
+.hot-week-section .hot-item {
+  margin-bottom: 6px; /* giảm khoảng cách giữa các item */
+}
+
+/* số thứ tự lớn (#1, #2,...) */
+.hot-week-section .hot-rank {
+  font-size: 24px; /* giảm size số lại để cân đối chiều cao */
+  margin-right: 8px; /* giảm margin phải để gọn hơn */
+}
+
+/* tiêu đề bài hot */
+.hot-week-section .hot-item a {
+  font-size: 13px; /* giảm size chữ tiêu đề */
+  line-height: 1.2; /* giảm chiều cao dòng */
+}
+
+/* thông tin phụ (tác giả, ngày tháng) */
+.hot-week-section .hot-item p {
+  font-size: 11px; /* giảm size chữ phụ */
+  line-height: 1;  /* giảm line-height để tiết kiệm chiều cao */
+}
+
+/* giảm khoảng cách dưới tiêu đề "Bài hot trong tuần" */
+
+/* Custom nút "Tất cả" */
+.brands-section .see-all {
+  color: #000; /* Đổi màu thành đen */
+  text-decoration: none; /* Bỏ gạch chân */
+}
+
+/* Thêm hiệu ứng khi rê chuột vào nút */
+.brands-section .see-all:hover {
+  text-decoration: underline; /* Hoặc bạn có thể giữ không gạch chân khi hover */
+  color: #555; /* Màu tối hơn khi hover */
+}
+
